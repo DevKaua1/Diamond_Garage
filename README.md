@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="Images/Logo.svg" alt="Logo da Diamond Garage" width="200">
+<img src="Images/completa_transparente.png" alt="Logo da Diamond Garage" width="200">
 
 # Diamond Garage
 
@@ -216,21 +216,14 @@ Apenas um navegador moderno e, para rodar localmente, um servidor estático simp
 
 ## 👨‍💻 Autores
 
+Projeto Integrador, **Grupo 5**, Centro Universitário Senac.
+
 | Integrante | Responsabilidade |
 |---|---|
-| **Gustavo<br>Oliveira** | Documentação do projeto e contextualização da proposta do sistema; elaboração das páginas `Sobre Nós` e `Contato`, incluindo a validação do formulário de contato (`contato.js`) |
-| **João Pedro<br>Bashiyo** | Prototipagem da interface no Figma, com foco na organização visual e na experiência de navegação; desenvolvimento das telas `Produto` e `Carrinho`, com busca, filtros, ordenação, detalhes do produto e controle do carrinho (`produto.js`, `produto2.js` e `carrinho.js`) |
-| **Kauã<br>Ribeiro** | Estruturação e padronização dos arquivos HTML e CSS do projeto; desenvolvimento das telas `Home`, `Entrega` e `Pagamento`, com busca de endereço pelo CEP (ViaCEP), cálculo de frete, validação de CPF e cartão e pagamento por Pix, cartão e boleto; contribuição na descrição das funcionalidades e da estrutura do sistema |
-| **Matheus<br>Dias** | Prototipagem da interface no Figma, visando à organização visual e à facilidade de uso da plataforma; desenvolvimento das telas `Login` e `Cadastro`, com validação de senha em tempo real, código de confirmação e verificação de e-mail (`login.js`, `cadastro.js` e `codigo-confirmacao.js`) |
-
-### 🧩 Resumo das responsabilidades
-
-| Integrante | Função | Telas |
-|---|---|---|
-| **Gustavo Oliveira da Silva** | Documentador do projeto | Sobre Nós · Contato |
-| **João Pedro Perez Bashiyo** | Desenvolvedor U.X | Produto · Carrinho |
-| **Kauã Ribeiro Caldeira** | Desenvolvedor Operacional | Home · Entrega · Pagamento |
-| **Matheus Silva Dias** | U.I Designer | Login · Cadastro |
+| <a href="https://github.com/OliveiraGustavo06"><b>Gustavo<br>Oliveira</b></a> | Documentação do projeto e contextualização da proposta do sistema; elaboração das páginas `Sobre Nós` e `Contato`, incluindo a validação do formulário de contato (`contato.js`) |
+| <a href="https://github.com/pedroj-dev"><b>João Pedro<br>Bashiyo</b></a> | Prototipagem da interface no Figma, com foco na organização visual e na experiência de navegação; desenvolvimento das telas `Produto` e `Carrinho`, com busca, filtros, ordenação, detalhes do produto e controle do carrinho (`produto.js`, `produto2.js` e `carrinho.js`) |
+| <a href="https://github.com/DevKaua1"><b>Kauã<br>Ribeiro</b></a> | Estruturação e padronização dos arquivos HTML e CSS do projeto; desenvolvimento das telas `Home`, `Entrega` e `Pagamento`, com busca de endereço pelo CEP (ViaCEP), cálculo de frete, validação de CPF e cartão e pagamento por Pix, cartão e boleto; contribuição na descrição das funcionalidades e da estrutura do sistema |
+| <a href="https://github.com/MatheusDias10"><b>Matheus<br>Dias</b></a> | Prototipagem da interface no Figma, visando à organização visual e à facilidade de uso da plataforma; desenvolvimento das telas `Login` e `Cadastro`, com validação de senha em tempo real, código de confirmação e verificação de e-mail (`login.js`, `cadastro.js` e `codigo-confirmacao.js`) |
 
 ## 🔮 Próximos passos
 
